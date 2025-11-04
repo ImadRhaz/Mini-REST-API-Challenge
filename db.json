@@ -1,0 +1,23 @@
+{
+  "patients": [
+    {
+      "id": "a90e2ee8-5a16-473f-8896-c804ceeb5b3c",
+      "name": "John Doe",
+      "email": "john.doe@example.com"
+    }
+  ],
+  "notes": [
+    {
+      "id": "ff53ac04-61d9-4d3e-89e1-738a0eb49138",
+      "patientId": "ID_DU_PATIENT",
+      "summary": "Patient reports mild headache and fatigue.",
+      "createdAt": "2025-11-04T14:35:07.556Z"
+    },
+    {
+      "id": "8aaa490b-6f6f-4651-aa22-aca95835cf9b",
+      "patientId": "a90e2ee8-5a16-473f-8896-c804ceeb5b3c",
+      "summary": "Patient reports mild headache and fatigue.",
+      "createdAt": "2025-11-04T14:35:50.373Z"
+    }
+  ]
+}
